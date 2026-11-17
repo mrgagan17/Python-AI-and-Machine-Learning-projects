@@ -31,7 +31,7 @@ Welcome to my portfolio of Artificial Intelligence and Machine Learning projects
 
 *   **Language:** Python
 *   **Libraries & Frameworks:** Scikit-Learn, TensorFlow/Keras, Pandas, NumPy, NLTK, OpenCV, PyTorch, Pygame, Streamlit
-*   **Development Tools:** VS Code, Antigravity IDE, Jupyter Notebook
+*   **Development Tools:** VS Code, Jupyter Notebook
 *   **Version Control:** Git & GitHub
 
 ## ⚙️ How to Run Locally
