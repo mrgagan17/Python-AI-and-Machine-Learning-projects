@@ -12,7 +12,7 @@ An interactive, Physics-based 2D simulated training track and neural reinforceme
 
 ![Autonomous Driving Output](output.png)
 
-## 🚀 Key Features
+## 🚀 Key Features:
 *   **Deep Q-Network Model Architecture:** Employs a Custom deep network in PyTorch (`dqn_architecture.py`) optimized through a Target model architecture, Adam optimization, and Experience Replay to guarantee learning convergence.
 *   **Simulation Physics with Pygame:** An on-the-fly rendering loop that creates a customizable visual race track, calculating dynamic car collisions and projecting multi-angle radar sensors for spatial feature mapping.
 *   **Intuitive dashboard:** Visualized training steps, lap rewards, episode tracking, and exploration epsilon decay in an interactive, dark-themed dashboard.
