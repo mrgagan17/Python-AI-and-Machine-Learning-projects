@@ -2,7 +2,7 @@
 
 Welcome to my portfolio of Artificial Intelligence and Machine Learning projects. This repository demonstrates my progression in building practical, data-driven applications, ranging from fundamental predictive models to computer vision, natural language processing, and reinforcement learning systems.
 
-## 🚀 Completed Projects
+## 🚀 Completed Projects:
 
 | Project Module | Engineering Domain | Core Technologies & Frameworks | Description |
 | :--- | :--- | :--- | :--- |
