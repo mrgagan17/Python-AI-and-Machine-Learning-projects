@@ -27,14 +27,14 @@ Welcome to my portfolio of Artificial Intelligence and Machine Learning projects
 | [**`twitter_sentiment`**](./twitter_sentiment) | **Live API Integration & NLP**| Tweepy, TextBlob, X API v2 | Scrapes live social media data streams to generate public sentiment polarity scores on specific keywords. |
 | [**`yolo_object_detection`**](./yolo_object_detection) | **Advanced Computer Vision** | YOLO, OpenCV, PyTorch | Implements real-time object detection and multi-class bounding box tracking on live video feeds using the You Only Look Once architecture. |
 
-## 🛠️ Technology Stack
+## 🛠️ Technology Stack:
 
 *   **Language:** Python
 *   **Libraries & Frameworks:** Scikit-Learn, TensorFlow/Keras, Pandas, NumPy, NLTK, OpenCV, PyTorch, Pygame, Streamlit
 *   **Development Tools:** VS Code, Jupyter Notebook
 *   **Version Control:** Git & GitHub
 
-## ⚙️ How to Run Locally
+## ⚙️ How to Run Locally:
 
 1. **Clone the repository:**
    ```bash
